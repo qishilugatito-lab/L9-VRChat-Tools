@@ -1,0 +1,9 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+ProjectSettings/L9MoverObjetoPlayMode.relative.json*
+Assets/L9_ClothSculpt_Meshes/
+Assets/L9_Quest_Materials/
+*.dll
+*.pdb
